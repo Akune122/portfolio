@@ -1,0 +1,73 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050608" />
+      <stop offset="55%" stop-color="#080C16" />
+      <stop offset="100%" stop-color="#050608" />
+    </linearGradient>
+    <radialGradient id="cobaltGlow" cx="78%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#2D68FF" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#1E40AF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050608" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D68FF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#5C8EFF" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="accentText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5C8EFF" />
+      <stop offset="100%" stop-color="#2D68FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="22" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Subtle Right Cosmic Glow -->
+  <rect x="2" y="2" width="1196" height="316" rx="21" fill="url(#cobaltGlow)" />
+
+  <!-- Minimal Constellation Stars on the Right -->
+  <g opacity="0.7">
+    <line x1="890" y1="110" x2="965" y2="150" stroke="#5C8EFF" stroke-opacity="0.25" stroke-width="1" />
+    <line x1="965" y1="150" x2="1045" y2="125" stroke="#5C8EFF" stroke-opacity="0.25" stroke-width="1" />
+    <line x1="965" y1="150" x2="1015" y2="215" stroke="#2D68FF" stroke-opacity="0.3" stroke-width="1" />
+    <line x1="890" y1="110" x2="855" y2="185" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1" />
+    <circle cx="890" cy="110" r="2.2" fill="#5C8EFF" />
+    <circle cx="965" cy="150" r="3" fill="#2D68FF" />
+    <circle cx="1045" cy="125" r="2" fill="#F4F6FA" />
+    <circle cx="1015" cy="215" r="2.2" fill="#5C8EFF" />
+    <circle cx="855" cy="185" r="1.8" fill="#F4F6FA" fill-opacity="0.7" />
+    <circle cx="1095" cy="175" r="1.5" fill="#F4F6FA" fill-opacity="0.55" />
+    <circle cx="920" cy="235" r="1.4" fill="#5C8EFF" fill-opacity="0.6" />
+    <circle cx="1020" cy="75" r="1.4" fill="#F4F6FA" fill-opacity="0.45" />
+    <circle cx="815" cy="120" r="1.3" fill="#5C8EFF" fill-opacity="0.5" />
+    <circle cx="1120" cy="110" r="1.5" fill="#5C8EFF" fill-opacity="0.45" />
+  </g>
+
+  <!-- Left Monogram Badge -->
+  <rect x="64" y="88" width="124" height="124" rx="26" fill="#0A0F1C" stroke="#2D68FF" stroke-opacity="0.65" stroke-width="1.8" />
+  <text x="126" y="166" text-anchor="middle" fill="#F4F6FA" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">LZ<tspan fill="#2D68FF">.</tspan></text>
+
+  <!-- Main Title -->
+  <text x="226" y="138" fill="#F4F6FA" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.5">
+    Loïc <tspan fill="url(#accentText)">ZAERCHER</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="228" y="176" fill="#9AA3B5" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="20" font-weight="400">
+    Portfolio · Administrateur Système &amp; Réseaux · Cybersécurité
+  </text>
+
+  <!-- Pill Badges -->
+  <g transform="translate(228, 202)">
+    <rect x="0" y="0" width="170" height="34" rx="17" fill="#2D68FF" fill-opacity="0.14" stroke="#2D68FF" stroke-opacity="0.5" />
+    <text x="85" y="22" text-anchor="middle" fill="#8AB0FF" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="500">Systèmes &amp; Réseaux</text>
+
+    <rect x="184" y="0" width="146" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.16" />
+    <text x="257" y="22" text-anchor="middle" fill="#D1D7E3" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="500">SIEM / XDR · SOC</text>
+
+    <rect x="344" y="0" width="110" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.16" />
+    <text x="399" y="22" text-anchor="middle" fill="#D1D7E3" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13" font-weight="500">FR / EN</text>
+  </g>
+</svg>
